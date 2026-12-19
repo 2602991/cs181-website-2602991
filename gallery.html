@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Culture Gallery | Rang Tamasha</title>
+  <meta name="description" content="Browse and filter Pakistan's folk instruments, dances, festivals and crafts by region and category.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Italiana&amp;family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <header id="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html">Rang Tamasha</a>
+      <div class="header-actions">
+        <button id="theme-btn" class="icon-btn" type="button" aria-pressed="false">Dark mode</button>
+        <button id="menu-btn" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head" aria-labelledby="page-heading">
+      <div class="container">
+        <div class="plaque">
+          <h1 id="page-heading">Culture Gallery</h1>
+          <p class="intro">Search by name, or filter by region and category. Tap the heart to save your favourites.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section class="section" aria-labelledby="filters-heading">
+      <div class="container">
+        <h2 id="filters-heading" class="sr-only">Filters</h2>
+
+        <div class="filters">
+          <div class="filter-row">
+            <label class="sr-only" for="search-box">Search by name</label>
+            <input type="search" id="search-box" placeholder="Search by name, e.g. Dhol">
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">Region</span>
+            <span id="region-filters" class="filter-row"></span>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">Category</span>
+            <span id="category-filters" class="filter-row"></span>
+          </div>
+
+          <div class="filter-row">
+            <button id="fav-filter" class="chip" type="button" aria-pressed="false">&#9829; My favourites only</button>
+          </div>
+        </div>
+
+        <p id="result-count" aria-live="polite"></p>
+        <p id="no-results" class="notice" hidden>No results found. Try a different search or filter.</p>
+
+        <!-- the cards are created by js/app.js from data/items.json -->
+        <div id="card-grid"></div>
+        <noscript><p class="notice">Please turn on JavaScript to see the gallery.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <hr class="divider">
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Rang Tamasha. Made by Sara Zainab (2602991, BSCSev-A) for CS-181.</p>
+      <p>Photo credits are listed in the README on GitHub.</p>
+    </div>
+  </footer>
+
+  <button id="to-top" class="to-top" type="button" aria-label="Back to top">Top</button>
+</body>
+</html>
