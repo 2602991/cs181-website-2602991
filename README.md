@@ -12,8 +12,8 @@ Visitors can search the culture cards and filter them by region and category, sa
 
 ## Live site
 
-**GitHub Pages link:** https://YOUR-USERNAME.github.io/cs181-website-2602991/
-(replace YOUR-USERNAME after turning on GitHub Pages)
+**GitHub Pages link:** https://2602991.github.io/cs181-website-2602991/
+
 
 ## How to run it on your computer
 
