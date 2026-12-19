@@ -1,0 +1,746 @@
+/* ==========================================================
+   Rang Tamasha - Cultures of Pakistan
+   css/style.css
+   Mobile-first: the basic styles are for phones. The media
+   queries at the bottom add bigger layouts at 600px and 900px.
+   ========================================================== */
+
+/* ---------- 1. Colour variables (light mode) ---------- */
+:root {
+  /* page colours */
+  --cream: #FFF7E6;
+  --ink: #2B2118;
+  --bg: #FFF7E6;
+  --text: #2B2118;
+  --card-bg: #FFFFFF;
+  --card-text: #2B2118;
+  --header-bg: #FFF7E6;
+  --input-bg: #FFFFFF;
+  --line: #E3D2B2;
+  --shadow: 0 6px 16px rgba(43, 33, 24, 0.18);
+  --error: #B3261E;
+  --success: #1B6B35;
+
+  /* link colours */
+  --link: #A0126B;
+  --link-visited: #6B2D8C;
+  --brand: #C2187F;
+
+  /* festive colours (the Punjab / Basant palette) */
+  --magenta: #C2187F;
+  --mustard: #F2B705;
+  --green: #1E9B4B;
+  --orange: #F26B21;
+  --turquoise: #17A8B8;
+}
+
+/* ---------- 2. Dark mode: the .dark class is toggled on <body> ---------- */
+body.dark {
+  --bg: #1E1510;
+  --text: #F5EAD6;
+  --card-bg: #2E211A;
+  --card-text: #F5EAD6;
+  --header-bg: #2A1D15;
+  --input-bg: #2E211A;
+  --line: #4A382B;
+  --shadow: 0 6px 16px rgba(0, 0, 0, 0.55);
+  --error: #FF9C94;
+  --success: #7FDB9C;
+  --link: #FF8FCB;
+  --link-visited: #D1A3FF;
+  --brand: #FF7DBD;
+}
+
+/* ---------- 3. Region palettes ----------
+   Every region has a main colour (--r-main), three accents
+   (--r-a, --r-b, --r-c) and a text colour that is readable
+   on the main colour (--r-on). Elements pick a palette with
+   the data-region attribute. */
+[data-region="punjab"] {
+  --r-main: #C2187F; --r-a: #F2B705; --r-b: #1E9B4B; --r-c: #F26B21; --r-on: #FFFFFF;
+}
+[data-region="sindh"] {
+  --r-main: #B8486A; --r-a: #8E1B2F; --r-b: #1F6FB2; --r-c: #D9B88A; --r-on: #FFFFFF;
+}
+[data-region="kpk"] {
+  --r-main: #1B2A6B; --r-a: #E8651B; --r-b: #D9A441; --r-c: #C8322E; --r-on: #FFFFFF;
+}
+[data-region="balochistan"] {
+  --r-main: #244A4A; --r-a: #C4372D; --r-b: #E0A526; --r-c: #E8862A; --r-on: #FFFFFF;
+}
+[data-region="gb"] {
+  --r-main: #EFE6D2; --r-a: #7A1F2B; --r-b: #C8322E; --r-c: #2A8FA6; --r-on: #7A1F2B;
+}
+[data-region="ajk"] {
+  --r-main: #1F6B35; --r-a: #D98C8C; --r-b: #A8213A; --r-c: #E6B422; --r-on: #FFFFFF;
+}
+
+/* ---------- 4. Base styles (fonts and colours are set once here) ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Nunito", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* big blocky headings */
+h1,
+h2,
+h3 {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  margin: 0 0 0.5em;
+}
+
+h1 { font-size: clamp(2.4rem, 9vw, 4.5rem); }
+h2 { font-size: clamp(1.9rem, 6vw, 3rem); }
+h3 { font-size: 1.6rem; }
+
+p { margin: 0 0 1em; }
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- 5. Links (LVHA order: link, visited, hover, active) ---------- */
+a:link { color: var(--link); }
+a:visited { color: var(--link-visited); }
+a:hover { color: var(--orange); }
+a:active { color: var(--green); }
+
+:focus {
+  outline: 3px solid var(--orange);
+  outline-offset: 2px;
+}
+
+/* ---------- 6. Header and navigation ---------- */
+#site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--header-bg);
+  border-bottom: 6px solid var(--magenta);
+  border-image: linear-gradient(90deg, #C2187F, #F2B705, #1E9B4B, #F26B21, #17A8B8) 1;
+  box-shadow: var(--shadow);
+}
+
+.header-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.brand {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+.brand:link,
+.brand:visited { color: var(--brand); }
+.brand:hover { color: var(--orange); }
+.brand:active { color: var(--green); }
+
+.header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.icon-btn {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  padding: 5px 12px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--mustard);
+  color: var(--ink);
+  cursor: pointer;
+}
+.icon-btn:hover { background: var(--orange); }
+
+/* the nav is hidden on phones until the menu button toggles .open */
+.site-nav {
+  display: none;
+  width: 100%;
+  order: 3; /* on phones the menu drops below the logo and buttons */
+}
+.site-nav.open { display: block; }
+
+.site-nav > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.site-nav a {
+  display: block;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 1.3rem;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+.site-nav a:link,
+.site-nav a:visited { color: var(--text); }
+.site-nav a:hover { background: var(--mustard); color: var(--ink); }
+.site-nav a:active { background: var(--orange); color: var(--ink); }
+.site-nav a[aria-current="page"] { background: var(--magenta); color: #FFFFFF; }
+
+/* ---------- 7. Hero and page headings ---------- */
+.hero,
+.page-head {
+  background-color: var(--magenta);
+  background-image: url("../images/pattern-truck.svg");
+  background-size: 80px 80px;
+  padding: 28px 0 36px;
+}
+
+/* the tile pattern is used on the About page */
+.page-head.tiles {
+  background-color: #1F6FB2;
+  background-image: url("../images/pattern-tile.svg");
+  background-size: 60px 60px;
+}
+
+/* a plain cream plaque keeps text away from the busy pattern */
+.plaque {
+  background: var(--cream);
+  color: var(--ink);
+  border: 6px solid var(--mustard);
+  border-radius: 28px;
+  padding: 22px 16px;
+  text-align: center;
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.plaque h1 { margin-bottom: 0.2em; }
+
+.hero-title { margin: 0; }
+
+.urdu-title {
+  display: block;
+  font-family: "Lalezar", "Aref Ruqaa", serif;
+  font-weight: 400;
+  font-size: clamp(4rem, 22vw, 9rem);
+  line-height: 1.3;
+  color: var(--magenta);
+  /* layered coloured shadows give the truck-art look */
+  text-shadow:
+    0.03em 0.03em 0 var(--mustard),
+    0.06em 0.06em 0 var(--green),
+    0.09em 0.09em 0 var(--turquoise),
+    0.12em 0.12em 0 var(--orange);
+}
+
+.english-title {
+  display: block;
+  font-size: clamp(1.4rem, 6vw, 2.4rem);
+  letter-spacing: 0.35em;
+  color: var(--ink);
+}
+
+.intro {
+  max-width: 640px;
+  margin: 12px auto 18px;
+}
+.hero .intro::first-letter {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 1.9em;
+  color: var(--magenta);
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 24px;
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 1.3rem;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 4px 4px 0 var(--ink);
+  background: var(--magenta);
+  color: #FFFFFF;
+  cursor: pointer;
+}
+.btn:link,
+.btn:visited { background: var(--magenta); color: #FFFFFF; }
+.btn:hover { background: var(--mustard); color: var(--ink); }
+.btn:active { background: var(--orange); color: var(--ink); }
+
+/* ---------- 8. Sections and divider ---------- */
+.section { padding: 32px 0; }
+.section-title { text-align: center; }
+.section-note { text-align: center; max-width: 600px; margin: 0 auto 24px; }
+
+/* patterned divider made only with CSS */
+.divider {
+  height: 14px;
+  margin: 0;
+  border: 0;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--magenta) 0 24px,
+    var(--mustard) 24px 48px,
+    var(--green) 48px 72px,
+    var(--orange) 72px 96px,
+    var(--turquoise) 96px 120px
+  );
+}
+
+/* ---------- 9. Region panels (Home page) ---------- */
+.panels {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+
+.panel {
+  display: block;
+  padding: 8px;
+  border-radius: 22px;
+  background-color: var(--r-a);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+.panel:link,
+.panel:visited,
+.panel:hover,
+.panel:active { color: var(--r-on); }
+.panel:hover { transform: translateY(-4px) rotate(-0.5deg); }
+
+/* patterned frames: Punjab = truck art, Sindh = blue tiles, others = stripes */
+.panel[data-region="punjab"] {
+  background-image: url("../images/pattern-truck.svg");
+  background-size: 40px 40px;
+}
+.panel[data-region="sindh"] {
+  background-image: url("../images/pattern-tile.svg");
+  background-size: 30px 30px;
+}
+.panel[data-region="kpk"],
+.panel[data-region="balochistan"],
+.panel[data-region="gb"],
+.panel[data-region="ajk"] {
+  background-image: repeating-linear-gradient(45deg, var(--r-a) 0 8px, var(--r-main) 8px 16px);
+}
+
+.panel img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 14px 14px 0 0;
+}
+
+.panel-body {
+  background: var(--r-main);
+  color: var(--r-on);
+  padding: 14px 16px 18px;
+  border-radius: 0 0 14px 14px;
+}
+
+.label {
+  margin: 0;
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.3em;
+}
+
+.region-name {
+  margin: 0;
+  font-family: "Italiana", Georgia, serif;
+  font-size: 2.2rem;
+  letter-spacing: 0.02em;
+}
+
+.keywords {
+  margin: 6px 0 0;
+  font-weight: 700;
+}
+
+/* ---------- 10. "What you will find" boxes ---------- */
+.types {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.type {
+  background: var(--card-bg);
+  color: var(--card-text);
+  border: 3px dashed var(--magenta);
+  border-radius: 16px;
+  padding: 14px 10px;
+  text-align: center;
+}
+.type:nth-child(1) { border-color: var(--magenta); }
+.type:nth-child(2) { border-color: var(--green); }
+.type:nth-child(3) { border-color: var(--orange); }
+.type:nth-child(4) { border-color: var(--turquoise); }
+.type-icon { font-size: 2rem; margin: 0; }
+.type h3 { margin: 4px 0; }
+.type p { margin: 0; font-size: 0.95rem; }
+
+/* ---------- 11. Gallery: filters ---------- */
+.filters {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-label {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.1em;
+  margin-right: 4px;
+}
+
+.chip {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.06em;
+  padding: 6px 14px;
+  border: 2px solid var(--r-a, var(--magenta));
+  border-radius: 999px;
+  background: var(--card-bg);
+  color: var(--card-text);
+  cursor: pointer;
+}
+.chip:hover { background: var(--mustard); color: var(--ink); }
+.chip.active {
+  background: var(--r-main, var(--magenta));
+  color: var(--r-on, #FFFFFF);
+}
+
+#result-count { font-weight: 700; margin-bottom: 14px; }
+
+.notice {
+  text-align: center;
+  font-weight: 700;
+  padding: 24px 12px;
+  border: 3px dashed var(--orange);
+  border-radius: 16px;
+}
+
+/* ---------- 12. Gallery: cards ---------- */
+#card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--card-bg);
+  color: var(--card-text);
+  border: 3px solid var(--r-a);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+
+/* coloured stripe on top of every card, in the region colours */
+.card::before {
+  content: "";
+  display: block;
+  height: 10px;
+  background: linear-gradient(90deg, var(--r-main), var(--r-a), var(--r-b), var(--r-c));
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.img-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  padding: 12px;
+  text-align: center;
+  background: var(--r-main);
+  color: var(--r-on);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 1.8rem;
+}
+
+.card-body {
+  flex: 1;
+  padding: 14px 16px 18px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px 12px;
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 1.05rem;
+  letter-spacing: 0.1em;
+  background: var(--r-main);
+  color: var(--r-on);
+  border: 2px solid var(--r-a);
+  border-radius: 999px;
+}
+
+.card h3 { margin: 8px 0 0; font-size: 1.9rem; }
+
+.card-region {
+  margin: 0 0 8px;
+  font-family: "Italiana", Georgia, serif;
+  font-size: 1.25rem;
+}
+
+.card-text { margin: 0; }
+
+.fav-btn {
+  position: absolute;
+  top: 18px;
+  right: 10px;
+  width: 42px;
+  height: 42px;
+  font-size: 1.5rem;
+  line-height: 1;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: #C2185B;
+  cursor: pointer;
+}
+.fav-btn:hover { background: var(--mustard); }
+.fav-btn[aria-pressed="true"] { background: #C2185B; color: #FFFFFF; }
+
+/* ---------- 13. About page ---------- */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.about-grid img {
+  width: 100%;
+  border: 6px solid var(--mustard);
+  border-radius: 18px;
+}
+
+figcaption { font-size: 0.9rem; margin-top: 6px; }
+figure { margin: 0; }
+
+.lists-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.table-wrap { overflow-x: auto; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card-bg);
+  color: var(--card-text);
+}
+caption {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.06em;
+  padding: 8px;
+}
+th,
+td {
+  padding: 10px 12px;
+  border: 2px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+thead th {
+  background: var(--magenta);
+  color: #FFFFFF;
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
+}
+tbody tr:nth-child(even) { background: rgba(242, 183, 5, 0.18); }
+
+/* ---------- 14. Contact form ---------- */
+.form-card {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 20px 16px;
+  background: var(--card-bg);
+  color: var(--card-text);
+  border: 4px solid var(--turquoise);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.form-row { margin-bottom: 16px; }
+
+label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="search"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  background: var(--input-bg);
+  color: var(--text);
+  border: 2px solid var(--line);
+  border-radius: 12px;
+}
+input[type="email"]:focus,
+input[type="text"]:focus,
+input[type="search"]:focus,
+select:focus,
+textarea:focus { border-color: var(--magenta); }
+
+textarea { min-height: 130px; resize: vertical; }
+
+.error {
+  display: block;
+  min-height: 1.3em;
+  margin-top: 4px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--error);
+}
+
+.form-success {
+  margin-top: 16px;
+  padding: 12px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--success);
+  border: 3px solid var(--success);
+  border-radius: 14px;
+}
+
+/* ---------- 15. Footer and back-to-top button ---------- */
+footer {
+  background: #2B2118;
+  color: #FFF7E6;
+  padding: 24px 0 28px;
+  text-align: center;
+}
+footer p { margin: 0 0 6px; }
+footer a:link,
+footer a:visited { color: #FFD966; }
+footer a:hover { color: #FFFFFF; }
+footer a:active { color: var(--orange); }
+
+.to-top {
+  position: fixed;
+  right: 14px;
+  bottom: 14px;
+  display: none;
+  padding: 8px 14px;
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--orange);
+  color: var(--ink);
+  cursor: pointer;
+  z-index: 90;
+}
+.to-top.show { display: block; }
+.to-top:hover { background: var(--mustard); }
+
+/* ==========================================================
+   Bigger screens (mobile-first: we only ADD things here)
+   ========================================================== */
+
+/* ---------- 16. Tablets: 600px and up ---------- */
+@media (min-width: 600px) {
+  .panels,
+  #card-grid,
+  .lists-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .types { grid-template-columns: repeat(4, 1fr); }
+  .plaque { padding: 30px 28px; }
+  .form-card { padding: 28px; }
+}
+
+/* ---------- 17. Laptops: 900px and up ---------- */
+@media (min-width: 900px) {
+  .panels,
+  #card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about-grid { grid-template-columns: 1.2fr 1fr; }
+
+  /* nav bar sits in one row, the menu button disappears */
+  .menu-btn { display: none; }
+  .brand { font-size: 1.9rem; }
+
+  .site-nav {
+    display: block;
+    width: auto;
+    order: 1;
+  }
+  .header-actions { order: 2; }
+  .site-nav > ul {
+    flex-direction: row;
+    padding: 0;
+  }
+}
