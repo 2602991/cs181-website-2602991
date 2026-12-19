@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Rang Tamasha</title>
+  <meta name="description" content="Suggest a piece of Pakistani culture that Rang Tamasha missed.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Italiana&amp;family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <header id="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html">Rang Tamasha</a>
+      <div class="header-actions">
+        <button id="theme-btn" class="icon-btn" type="button" aria-pressed="false">Dark mode</button>
+        <button id="menu-btn" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head" aria-labelledby="page-heading">
+      <div class="container">
+        <div class="plaque">
+          <h1 id="page-heading">Suggest something we missed</h1>
+          <p class="intro">Know an instrument, dance, festival or craft that belongs here? Tell us about it.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section class="section" aria-labelledby="form-heading">
+      <div class="container">
+        <h2 id="form-heading" class="sr-only">Suggestion form</h2>
+        <div class="form-card">
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <label for="fullname">Your name</label>
+              <input type="text" id="fullname" name="fullname" autocomplete="name" aria-describedby="fullname-error">
+              <span id="fullname-error" class="error"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="email">Your email</label>
+              <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+              <span id="email-error" class="error"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="region">Which region is it from?</label>
+              <select id="region" name="region" aria-describedby="region-error">
+                <option value="">Choose a region</option>
+                <option value="Punjab">Punjab</option>
+                <option value="Sindh">Sindh</option>
+                <option value="Khyber Pakhtunkhwa">Khyber Pakhtunkhwa</option>
+                <option value="Balochistan">Balochistan</option>
+                <option value="Gilgit-Baltistan">Gilgit-Baltistan</option>
+                <option value="Azad Jammu &amp; Kashmir">Azad Jammu &amp; Kashmir</option>
+              </select>
+              <span id="region-error" class="error"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Tell us about it</label>
+              <textarea id="message" name="message" aria-describedby="message-error"></textarea>
+              <span id="message-error" class="error"></span>
+            </div>
+
+            <button class="btn" type="submit">Send suggestion</button>
+            <p id="form-success" class="form-success" role="status" hidden></p>
+          </form>
+          <p>This is a student project, so your message is not stored or sent anywhere.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <hr class="divider">
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Rang Tamasha. Made by Sara Zainab (2602991, BSCSev-A) for CS-181.</p>
+      <p>Photo credits are listed in the README on GitHub.</p>
+    </div>
+  </footer>
+
+  <button id="to-top" class="to-top" type="button" aria-label="Back to top">Top</button>
+</body>
+</html>
