@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rang Tamasha | Cultures of Pakistan</title>
+  <meta name="description" content="A colourful guide to the instruments, dances, festivals and crafts of Pakistan's regions.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Italiana&amp;family=Lalezar&amp;family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <header id="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html">Rang Tamasha</a>
+      <div class="header-actions">
+        <button id="theme-btn" class="icon-btn" type="button" aria-pressed="false">Dark mode</button>
+        <button id="menu-btn" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero: the Urdu title is only on this page -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="plaque">
+          <h1 id="hero-heading" class="hero-title">
+            <span class="urdu-title" lang="ur" dir="rtl">رنگ تماشا</span>
+            <span class="english-title">Rang Tamasha</span>
+          </h1>
+          <p class="intro">Pakistan is a land of many colours. From the beat of the dhol in Punjab to the embroidered caps of Gilgit-Baltistan, every region has its own instruments, dances, festivals and crafts. Pick a region below and start exploring.</p>
+          <a class="btn" href="gallery.html">Explore the gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Six region panels: each one opens the gallery for that region -->
+    <section class="section" id="regions" aria-labelledby="regions-heading">
+      <div class="container">
+        <h2 id="regions-heading" class="section-title">Explore by region</h2>
+        <p class="section-note">Six regions, six colour palettes. Tap a panel to see its culture cards.</p>
+
+        <div class="panels">
+          <a class="panel" data-region="punjab" href="gallery.html?region=punjab">
+            <img src="images/region-punjab.jpg" alt="People holding colourful kites on a brick balcony">
+            <div class="panel-body">
+              <p class="label">CULTURE</p>
+              <h3 class="region-name">Punjab</h3>
+              <p class="keywords">Dhol &middot; Basant &middot; Colourful kites</p>
+            </div>
+          </a>
+
+          <a class="panel" data-region="sindh" href="gallery.html?region=sindh">
+            <img src="images/region-sindh.jpg" alt="A shop full of red and brown ajrak cloth and embroidered clothes">
+            <div class="panel-body">
+              <p class="label">CULTURE</p>
+              <h3 class="region-name">Sindh</h3>
+              <p class="keywords">Ajrak &middot; Cultural Day &middot; Blue tiles</p>
+            </div>
+          </a>
+
+          <a class="panel" data-region="kpk" href="gallery.html?region=kpk">
+            <img src="images/region-khyber-pakhtunkhwa.jpg" alt="Painting of male dancers in red vests and white clothes in mid-dance">
+            <div class="panel-body">
+              <p class="label">CULTURE</p>
+              <h3 class="region-name">Khyber Pakhtunkhwa</h3>
+              <p class="keywords">Rubab &middot; Attan &middot; Mountain valleys</p>
+            </div>
+          </a>
+
+          <a class="panel" data-region="balochistan" href="gallery.html?region=balochistan">
+            <img src="images/region-balochistan.jpg" alt="Hands stitching red Balochi embroidery on black cloth">
+            <div class="panel-body">
+              <p class="label">CULTURE</p>
+              <h3 class="region-name">Balochistan</h3>
+              <p class="keywords">Embroidery &middot; Sibi Mela &middot; Rocky hills</p>
+            </div>
+          </a>
+
+          <a class="panel" data-region="gb" href="gallery.html?region=gb">
+            <img src="images/region-gilgit-baltistan.jpg" alt="Polo players on horses with snowy mountains behind them">
+            <div class="panel-body">
+              <p class="label">CULTURE</p>
+              <h3 class="region-name">Gilgit-Baltistan</h3>
+              <p class="keywords">Shandur Polo &middot; Woollen caps &middot; High mountains</p>
+            </div>
+          </a>
+
+          <a class="panel" data-region="ajk" href="gallery.html?region=ajk">
+            <img src="images/region-azad-kashmir.jpg" alt="A maroon pashmina shawl with a paisley pattern">
+            <div class="panel-body">
+              <p class="label">CULTURE</p>
+              <h3 class="region-name">Azad Jammu &amp; Kashmir</h3>
+              <p class="keywords">Pashmina &middot; Pheran &middot; Snowy valleys</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- The four kinds of culture cards -->
+    <section class="section" aria-labelledby="types-heading">
+      <div class="container">
+        <h2 id="types-heading" class="section-title">What you will find</h2>
+        <div class="types">
+          <div class="type">
+            <p class="type-icon" aria-hidden="true">&#129345;</p>
+            <h3>Instruments</h3>
+            <p>Drums, strings and the sounds of home.</p>
+          </div>
+          <div class="type">
+            <p class="type-icon" aria-hidden="true">&#128131;</p>
+            <h3>Dances</h3>
+            <p>Circles, spins and celebration.</p>
+          </div>
+          <div class="type">
+            <p class="type-icon" aria-hidden="true">&#127881;</p>
+            <h3>Festivals</h3>
+            <p>Fairs, kites and mountain games.</p>
+          </div>
+          <div class="type">
+            <p class="type-icon" aria-hidden="true">&#129526;</p>
+            <h3>Crafts</h3>
+            <p>Prints, stitches and woven stories.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <hr class="divider">
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Rang Tamasha. Made by Sara Zainab (2602991, BSCSev-A) for CS-181.</p>
+      <p>Photo credits are listed in the README on GitHub.</p>
+    </div>
+  </footer>
+
+  <button id="to-top" class="to-top" type="button" aria-label="Back to top">Top</button>
+</body>
+</html>
