@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Rang Tamasha</title>
+  <meta name="description" content="Why Rang Tamasha was made, and a table of the culture cards for each region of Pakistan.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Italiana&amp;family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <header id="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html">Rang Tamasha</a>
+      <div class="header-actions">
+        <button id="theme-btn" class="icon-btn" type="button" aria-pressed="false">Dark mode</button>
+        <button id="menu-btn" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head tiles" aria-labelledby="page-heading">
+      <div class="container">
+        <div class="plaque">
+          <h1 id="page-heading">About Rang Tamasha</h1>
+          <p class="intro">A colourful show of Pakistan's culture, one region at a time.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section class="section" aria-labelledby="why-heading">
+      <div class="container about-grid">
+        <div>
+          <h2 id="why-heading">Why I made this site</h2>
+          <p>I made Rang Tamasha for my CS-181 Application of ICT course. &ldquo;Rang&rdquo; means colour and &ldquo;tamasha&rdquo; means a show, so the name means a colourful show. I wanted a website that feels as bright and lively as the culture it is about.</p>
+          <p>Pakistan has six main regions, and each one has its own music, dances, festivals and crafts. This site collects a few of them in one place, so you can browse them by region or by type.</p>
+          <p>Want to read more? Visit the <a href="https://en.wikipedia.org/wiki/Culture_of_Pakistan" target="_blank" rel="noopener">Culture of Pakistan page on Wikipedia</a>, or <a href="#region-table">jump to the region table</a> below.</p>
+        </div>
+        <figure>
+          <img src="images/pakistan-map.jpg" alt="A map of Pakistan made from patches of embroidery and fabric, with labels such as Ajrak, Phulkari and Balochi Taanka">
+          <figcaption>An embroidery map of Pakistan: every region has its own stitches.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section class="section" id="region-table" aria-labelledby="table-heading">
+      <div class="container">
+        <h2 id="table-heading" class="section-title">Cards by region</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Which culture cards belong to each region</caption>
+            <thead>
+              <tr>
+                <th scope="col">Region</th>
+                <th scope="col">Instrument</th>
+                <th scope="col">Dance</th>
+                <th scope="col">Festival</th>
+                <th scope="col">Craft</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Punjab</th>
+                <td>Dhol</td>
+                <td>-</td>
+                <td>Basant</td>
+                <td>-</td>
+              </tr>
+              <tr>
+                <th scope="row">Sindh</th>
+                <td>-</td>
+                <td>-</td>
+                <td>Sindhi Cultural Day</td>
+                <td>Ajrak</td>
+              </tr>
+              <tr>
+                <th scope="row">Khyber Pakhtunkhwa</th>
+                <td>Rubab</td>
+                <td>Attan</td>
+                <td>-</td>
+                <td>-</td>
+              </tr>
+              <tr>
+                <th scope="row">Balochistan</th>
+                <td>-</td>
+                <td>-</td>
+                <td>Sibi Mela</td>
+                <td>Balochi Embroidery</td>
+              </tr>
+              <tr>
+                <th scope="row">Gilgit-Baltistan</th>
+                <td>-</td>
+                <td>-</td>
+                <td>Shandur Polo Festival</td>
+                <td>Embroidered Caps</td>
+              </tr>
+              <tr>
+                <th scope="row">Azad Jammu &amp; Kashmir</th>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>Pashmina Shawls, Pheran</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section class="section" aria-labelledby="lists-heading">
+      <div class="container">
+        <h2 id="lists-heading" class="section-title">Using the site</h2>
+        <div class="lists-grid">
+          <div>
+            <h3>What you will find</h3>
+            <ul>
+              <li>Instruments, from drums to string instruments</li>
+              <li>Folk dances and where they are performed</li>
+              <li>Festivals, fairs and celebrations</li>
+              <li>Crafts such as prints, shawls and embroidery</li>
+            </ul>
+          </div>
+          <div>
+            <h3>How to use the filters</h3>
+            <ol>
+              <li>Open the Gallery page.</li>
+              <li>Pick a region, or leave it on All.</li>
+              <li>Pick a category such as Festival or Craft.</li>
+              <li>Type in the search box to find a card by name.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <hr class="divider">
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Rang Tamasha. Made by Sara Zainab (2602991, BSCSev-A) for CS-181.</p>
+      <p>Photo credits are listed in the README on GitHub.</p>
+    </div>
+  </footer>
+
+  <button id="to-top" class="to-top" type="button" aria-label="Back to top">Top</button>
+</body>
+</html>
