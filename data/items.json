@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Dhol",
+    "region": "Punjab",
+    "category": "Instrument",
+    "description": "The dhol is a big double-headed drum played with two sticks, one thick and one thin. It drives the rhythm at Punjabi weddings, melas and Bhangra dances. Its loud, steady beat can be heard from far away.",
+    "image": "images/dhol.jpg",
+    "imageCredit": "To be added"
+  },
+  {
+    "id": 2,
+    "name": "Basant",
+    "region": "Punjab",
+    "category": "Festival",
+    "description": "Basant is a spring festival traditionally celebrated in Punjab with colourful kites, yellow clothes and happy gatherings on rooftops. Kite flying has been restricted at times because of safety concerns.",
+    "image": "images/basant.jpg",
+    "imageCredit": "To be added"
+  },
+  {
+    "id": 3,
+    "name": "Ajrak",
+    "region": "Sindh",
+    "category": "Craft",
+    "description": "Ajrak is a cloth from Sindh printed by hand with carved wooden blocks. It is known for deep reds and blues and repeating geometric patterns. It is often given as a sign of honour.",
+    "image": "images/ajrak.jpg",
+    "imageCredit": "To be added"
+  },
+  {
+    "id": 4,
+    "name": "Sindhi Cultural Day",
+    "region": "Sindh",
+    "category": "Festival",
+    "description": "Sindhi Cultural Day is celebrated in early December. People wear ajrak and the Sindhi topi, and enjoy music, dance and colourful stalls that show off the traditions of Sindh.",
+    "image": "images/sindhi-cultural-day.jpg",
+    "imageCredit": "To be added"
+  },
+  {
+    "id": 5,
+    "name": "Rubab",
+    "region": "Khyber Pakhtunkhwa",
+    "category": "Instrument",
+    "description": "The rubab is a plucked string instrument with a deep, warm sound, closely linked to Pashtun music. Its carved wooden body is covered with animal skin, and fine ones are decorated with mother-of-pearl.",
+    "image": "images/rubab.jpg",
+    "imageCredit": "To be added"
+  },
+  {
+    "id": 6,
+    "name": "Attan",
+    "region": "Khyber Pakhtunkhwa",
+    "category": "Dance",
+    "description": "Attan is a traditional dance of the Pashtun people. Dancers move together in a circle to the beat of drums, and the steps get faster and faster. It is performed at weddings and other celebrations.",
+    "image": "images/attan.jpg",
+    "imageCredit": "To be added"
+  },
+  {
+    "id": 7,
+    "name": "Balochi Embroidery",
+    "region": "Balochistan",
+    "category": "Craft",
+    "description": "Balochi embroidery is detailed needlework stitched by hand, often in bright reds with small geometric designs. It decorates dresses and is a skill that is passed down in families.",
+    "image": "images/balochi-embroidery.jpg",
+    "imageCredit": "To be added"
+  },
+  {
+    "id": 8,
+    "name": "Sibi Mela",
+    "region": "Balochistan",
+    "category": "Festival",
+    "description": "Sibi Mela is a yearly fair held in Sibi, Balochistan. It brings people together for folk music, cultural performances and traditional sports, and it is a chance to enjoy local culture.",
+    "image": "images/sibi-mela.jpg",
+    "imageCredit": "To be added"
+  },
+  {
+    "id": 9,
+    "name": "Shandur Polo Festival",
+    "region": "Gilgit-Baltistan",
+    "category": "Festival",
+    "description": "The Shandur Polo Festival is held high in the mountains on the Shandur Pass. Teams from Gilgit-Baltistan and Chitral play polo on one of the highest polo grounds in the world, with local music and dance around the match.",
+    "image": "images/shandur-polo.jpg",
+    "imageCredit": "To be added"
+  },
+  {
+    "id": 10,
+    "name": "Embroidered Caps",
+    "region": "Gilgit-Baltistan",
+    "category": "Craft",
+    "description": "Warm woollen caps are an important part of traditional dress in Gilgit-Baltistan. Many have a band of colourful embroidery, and some are decorated with feathers for special occasions.",
+    "image": "images/gb-caps.jpg",
+    "imageCredit": "To be added"
+  },
+  {
+    "id": 11,
+    "name": "Pashmina Shawls",
+    "region": "Azad Jammu & Kashmir",
+    "category": "Craft",
+    "description": "Pashmina shawls are soft, warm wraps made from fine wool and long linked with Kashmir. They are admired for their delicate weaving and rich patterns, such as the paisley design.",
+    "image": "images/pashmina.jpg",
+    "imageCredit": "To be added"
+  },
+  {
+    "id": 12,
+    "name": "Pheran",
+    "region": "Azad Jammu & Kashmir",
+    "category": "Craft",
+    "description": "The pheran is a long, loose woollen garment worn in Kashmir to stay warm in winter. It is often decorated with embroidery around the neck and sleeves, and it is worn by both men and women.",
+    "image": "images/pheran.jpg",
+    "imageCredit": "To be added"
+  }
+]
