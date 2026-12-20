@@ -40,9 +40,9 @@ Open the folder in VS Code and use the **Live Server** extension, or just use th
 
 ## Screenshots
 
-- Desktop: _add screenshot here_
-- Mobile: _add screenshot here_
-- W3C validator result: _add screenshot here_
+- Desktop: ![Desktop view](screenshots/desktop.png)
+- Mobile: ![Mobile view](screenshots/mobile.png)
+- W3C validator result: ![W3C validator](screenshots/validator.png)
 
 ## Testing
 
