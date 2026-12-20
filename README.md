@@ -52,24 +52,27 @@ Tested in: Chrome and Firefox (fill in the versions), and in DevTools device mod
 
 ### Photos
 
-| File | Used for | Source and photographer | Licence |
-|---|---|---|---|
-| images/dhol.jpg | Dhol | To be added | To be added |
-| images/basant.jpg | Basant, Punjab panel | To be added | To be added |
-| images/ajrak.jpg | Ajrak | To be added | To be added |
-| images/ajrak-shop.jpg | Sindh panel | To be added | To be added |
-| images/sindhi-cultural-day.jpg | Sindhi Cultural Day | To be added | To be added |
-| images/rubab.jpg | Rubab | To be added | To be added |
-| images/attan.jpg | Attan, Khyber Pakhtunkhwa panel | To be added | To be added |
-| images/balochi-embroidery.jpg | Balochi Embroidery, Balochistan panel | To be added | To be added |
-| images/sibi-mela.jpg | Sibi Mela | To be added | To be added |
-| images/shandur-polo.jpg | Shandur Polo Festival, Gilgit-Baltistan panel | To be added | To be added |
-| images/gb-caps.jpg | Embroidered Caps | To be added | To be added |
-| images/pashmina.jpg | Pashmina Shawls, Azad Jammu & Kashmir panel | To be added | To be added |
-| images/pheran.jpg | Pheran | To be added | To be added |
-| images/pakistan-map.jpg | About page | To be added | To be added |
+Most photos were found through Google Images, so the original photographers are not known. Three photos are used with the photographers' permission. If you are the owner of a photo and want it credited or removed, please contact me.
 
-(The `region-*.jpg` files are copies of the photos above, used on the Home page panels.)
+| File | Used for | Source | Permission |
+|---|---|---|---|
+| images/dhol.jpg | Dhol | Used with permission from the creator | Permission received |
+| images/basant.jpg | Basant, Punjab panel | Found via Google Images, original photographer unknown | Not stated |
+| images/ajrak.jpg | Ajrak | Found via Google Images, original photographer unknown | Not stated |
+| images/ajrak-shop.jpg | Sindh panel | Found via Google Images, original photographer unknown | Not stated |
+| images/sindhi-cultural-day.jpg | Sindhi Cultural Day | Found online, original photographer unknown | Not stated |
+| images/rubab.jpg | Rubab | Found online, original photographer unknown | Not stated |
+| images/attan.jpg | Attan, Khyber Pakhtunkhwa panel | Used with permission from the artist | Permission received |
+| images/balochi-embroidery.jpg | Balochi Embroidery, Balochistan panel | Found via Google Images, original photographer unknown | Not stated |
+| images/sibi-mela.jpg | Sibi Mela | Found via Google Images, original photographer unknown | Not stated |
+| images/shandur-polo.jpg | Shandur Polo Festival, Gilgit-Baltistan panel | Found via Google Images, original photographer unknown | Not stated |
+| images/gb-caps.jpg | Embroidered Caps | Found on Instagram (watermark: artby_nasir) | Not stated |
+| images/pashmina.jpg | Pashmina Shawls | Found online, original photographer unknown | Not stated |
+| images/pheran.jpg | Pheran | Sahran Photography | Permission received |
+| images/pakistan-map.jpg | About page | Found via Google Images, original creator unknown | Not stated |
+| images/region-azad-kashmir.jpg | Azad Jammu & Kashmir panel | Found via Google Images, original photographer unknown | Not stated |
+
+(The other `region-*.jpg` files are copies of the photos above, used on the Home page panels.)
 
 ### Fonts
 
